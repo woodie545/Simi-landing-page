@@ -1,0 +1,47 @@
+@import "tailwindcss";
+header nav a:hover{
+    @apply bg-black text-white text-xl px-3 py-1 rounded-xl 
+}
+
+header button:hover{
+    @apply bg-black text-white
+}
+#about p:hover{
+    @apply bg-black text-white rounded-2xl p-3 shadow-2xs
+}
+
+#about p{
+    @apply mx-auto
+}
+
+#about p span{
+    @apply font-bold
+}
+
+#list div{
+    @apply w-87 lg:w-120 bg-[#f9ecda] p-4 border border-[#f8c577] rounded-lg 
+}
+
+#list div h1{
+    @apply font-semibold text-xl pb-2
+}
+
+#list div p{
+    @apply text-xs 
+}
+
+footer #f-div div{
+    @apply space-y-3
+}
+
+footer #f-div div h1{
+    @apply font-bold text-lg
+}
+
+footer #f-div div p{
+    @apply text-sm
+}
+
+#bottom p{
+    @apply text-[6px]
+}
